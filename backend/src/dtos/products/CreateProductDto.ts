@@ -39,7 +39,7 @@ export class CreateProductDTO{
         }
         
 
-        return new CreateProductDTO(name, description, price, stock, imageUrl)
+        return new CreateProductDTO(name, description, price, stock, typeof imageUrl === 'string' ? imageUrl : undefined)
     }
 
     
